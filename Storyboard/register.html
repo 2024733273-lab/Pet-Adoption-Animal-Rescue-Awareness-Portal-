@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Registration</title>
+</head>
+<body>
+
+    <h2>User Registration</h2>
+
+    <form>
+        <label>Full Name:</label><br>
+        <input type="text" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" required><br><br>
+
+        <label>Password:</label><br>
+        <input type="password" required minlength="6"><br><br>
+
+        <label>Confirm Password:</label><br>
+        <input type="password" required><br><br>
+
+        <label>User Role:</label><br>
+        <select required>
+            <option value="">Select Role</option>
+            <option>User</option>
+            <option>Admin</option>
+        </select><br><br>
+
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+    </form>
+
+    <br>
+    <a href="login.html">Back to Login</a>
+
+</body>
+</html>
